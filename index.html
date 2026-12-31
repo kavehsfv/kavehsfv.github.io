@@ -24,8 +24,7 @@
                     I am a PhD Candidate in Computer Science at the <a href="https://missouri.edu/">University of Missouri</a>, advised by <a href="https://engineering.missouri.edu/faculty/kannappan-palaniappan/">Prof. K. Palaniappan</a> at the <a href="https://cell.missouri.edu/home">Computational Imaging & Vision Analysis (CIVA) Lab</a>. My research focuses on computer vision, deep learning, and their applications in robotics and scientific analysis.
                   </p>
                   <p>
-                    Previously, I received a dual M.Sc. & B.Sc. in Dynamical & Control Systems from <a href="https://en.sharif.edu">Sharif University of Technology</a> and an M.Sc. in Computer & Electrical Engineering from the University of Missouri.
-                  </p>
+                    Previously, I received an M.Sc. in Computer &amp; Electrical Engineering from the University of Missouri (2021 &ndash; 2023) and M.Sc. and B.Sc. degrees in Mechanical Engineering from <a href="https://en.sharif.edu">Sharif University of Technology</a>.</p>
                   <p style="text-align:center">
                     <a href="mailto:safavi.kaveh@gmail.com">Email</a> &nbsp/&nbsp
                     <a href="data/CV.pdf">CV</a> &nbsp/&nbsp
@@ -62,8 +61,7 @@
                 <td style="padding:20px;width:100%;vertical-align:middle">
                   <heading>Bio</heading>
                   <p>
-                    I am a PhD student specializing in computer vision, with a robust interdisciplinary background in control systems and algorithm optimization. This fusion of expertise enables me to innovate at the intersection of computer vision, machine learning, and dynamical systems. My doctoral work involves developing deep learning frameworks for 3D reconstruction, real-time feature tracking, and explainable AI (XAI). My skills include Computer Vision (Object Tracking, SfM, GANs), Control Theory, and programming in Pytorch, Python, and C++.
-                  </p>
+                    I am a PhD student specializing in computer vision, with a robust interdisciplinary background in control systems and algorithm optimization. This fusion of expertise enables me to innovate at the intersection of computer vision, machine learning, and dynamical systems. My doctoral work involves developing deep learning frameworks for explainable AI (XAI), real-time feature tracking, feature reduction and selection, and their applications to image retrieval, scientific imaging, and veterinary biomechanics.</p>
                 </td>
               </tr>
             </tbody>
@@ -80,18 +78,19 @@
                     <br>
                     <strong>Algorithms:</strong>
                     <ul>
-                        <li><b>3D Point Tracking in Monocular Videos:</b> End-to-end deep learning framework to estimate 3D trajectories, scene geometry, and camera motion from monocular videos.</li>
-                        <li><b>Coarse-to-fine feature keypoint tracks using Transformer:</b> Transformer-based method for accurate pixel-level keypoint tracking to improve SfM and feature tracking applications.</li>
-                        <li><b>Real-Time Feature Tracking in Monocular Videos:</b> High-speed algorithms for real-time feature tracking.</li>
-                        <li><b>Gram-Schmidt Feature Reduction Class Activation Map (GFR-CAM):</b> An XAI framework to generate multiple visual explanations via feature decomposition.</li>
-                        <li><b>3D Measurement Tool for WAMI dataset:</b> A cross-platform 3D measurement and GUI annotation tool for analyzing large photogrammetric datasets.</li>
-                    </ul>
+                        <li><b>Gram-Schmidt Feature Decomposition (GFR-CAM, GFS-CAM):</b> Gradient-free XAI frameworks leveraging Gram-Schmidt orthogonalization to systematically extract orthogonal components, enabling hierarchical and disentangled visual explanations for complex scenes.</li>
+                        <li><b>Curvature-Preserving Manifold Visualization (OrthoMDA):</b> Nonlinear manifold visualization for regression networks using explicit polynomial feature expansion and orthogonalization to preserve local manifold curvature and geodesic distances.</li>
+                        <li><b>VFTrack: Visual Feature Tracking Framework:</b> Real-time tracking pipeline integrating handcrafted and deep feature matchers (e.g., ALIKED, LightGlue) to continuously decompose per-particle kinematics into axial and lateral motions.</li>
+                        <li><b>Local Feature Descriptor Compression:</b> Training-free sequential deflation via Modified Gram-Schmidt to compress high-dimensional descriptors (SIFT, HardNet), significantly reducing memory while preserving discriminability.</li>
+                        <li><b>Historical Writer Identification:</b> GFR with polynomial feature augmentation to disentangle stylistic signals from degradation artifacts in historical documents, achieving superior accuracy on IAM-Hist and ICDAR-HWI benchmarks.</li>
+                        <li><b>Adaptive Fractional-Order Chaotic Control:</b> Adaptive sliding mode and delayed feedback control schemes using Lyapunov stability theory to synchronize and stabilize unknown fractional-order chaotic systems.</li>
+</ul>
                     <strong>Applications:</strong>
                     <ul>
-                        <li><b>3D Scene Mapping for Augmented Reality and Robotics:</b> Using a differentiable SfM framework to generate dense 3D maps for robust AR and autonomous navigation.</li>
-                        <li><b>Kinematic Analysis and Shape Estimation of CNT Pillars:</b> Applying feature tracking algorithms to analyze carbon nanotube growth rates and estimate pillar shapes.</li>
-                        <li><b>Horse Lameness Detection through Video Feature Tracking:</b> A highly accurate feature tracking pipeline for analyzing horse skeletal movement to detect lameness.</li>
-                    </ul>
+                        <li><b>Rayleigh-GS: Manifold Channel Selection for Image Retrieval:</b> Training-free, projection-free method that greedily selects native channels of frozen vision encoders (DINOv2, CLIP, SigLIP) whose Gram-Schmidt residuals are smoothest over a gallery kNN graph, with Spectral SNR weights; gaining up to 26.9 pp mAP over Pivoted-QR across 11 backbones.</li>
+                        <li><b>AI-Driven Material Discovery (CNTNeXt) &amp; Self-Assembly:</b> Deep learning pipelines utilizing ResNeXt and CycleGAN-generated multi-layer synthetic images to predict mechanical properties of CNT forests and analyze in-situ ESEM growth kinematics.</li>
+                        <li><b>Equine Lameness Assessment:</b> Applying the VFTrack framework for highly accurate and computationally efficient independent feature tracking of anatomical landmarks to detect movement asymmetries in trotting horses.</li>
+</ul>
                 </td>
               </tr>
             </tbody>
@@ -100,46 +99,121 @@
           <hr>
 
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+            <tbody>
+              <tr>
+                <td style="padding:20px;width:100%;vertical-align:middle">
+                  <heading>Computer Vision Challenges</heading>
+                    <ul style="list-style:none;padding-left:0">
+                      <li><b>16th / 77</b> &nbsp; <b>Learn2Reg 2026 (MICCAI 2026)</b>, Deformable registration of longitudinal whole-body PSMA PET/CT scans</li>
+                      <li><b>4th / 11</b> &nbsp; <b>RetailAction WACV 2027</b>, Localizing shopper-shelf interactions in overhead retail videos</li>
+                      <li><b>23rd / 27</b> &nbsp; <b>PhysAI ECCV 2026</b>, Metric 3D point tracking of dynamic scenes in monocular videos</li>
+                    </ul>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <hr>
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
               <tbody>
                 <tr>
                   <td style="padding:20px;width:100%;vertical-align:middle">
                     <heading>Publications</heading>
                       <p>
-                        <strong>GFR-CAM: Gram-Schmidt Feature Reduction for Hierarchical CAMs</strong><br>
+                        <strong>Gram-Schmidt Feature Selection for Class Activation Maps</strong><br>
                         <strong>K. Safavigerdini</strong>, et al.<br>
-                        <em>International Conference on Computer Vision (<strong>ICCV</strong>)</em>, 2025.
+                        <em>IEEE International Conference on Acoustics, Speech and Signal Processing (<strong>ICASSP</strong>)</em>, 2026.
                       </p>
                       <p>
-                        <strong>Automated Feature Tracking for Real-Time Kinematic Analysis and Shape Estimation of Carbon Nanotube Growth</strong><br>
+                        <strong>Generative AI Video Evaluation: Survey of Metrics, Benchmarks, and Trustworthiness</strong><br>
                         <strong>K. Safavigerdini</strong>, et al.<br>
-                        <em>International Conference on Computer Vision (<strong>ICCV</strong>)</em>, 2025.
+                        <em>CVPR Workshop (<strong>VGBE</strong>)</em>, 2026.
                       </p>
                       <p>
-                        <strong>Predicting Mechanical Properties of CNT Images Using MLS</strong><br>
+                        <strong>Machine Unlearning in Computer Vision: Survey of Methods from Discriminative to Generative Foundation Models</strong><br>
                         <strong>K. Safavigerdini</strong>, et al.<br>
-                        <em>IEEE International Conference on Image Processing (<strong>ICIP</strong>)</em>, 2023.
+                        <em>CVPR Workshop (<strong>MUV</strong>)</em>, 2026.
                       </p>
                       <p>
-                        <strong>Creating semi-Quanta MLS CNT images using CycleGAN</strong><br>
+                        <strong>Autonomous Perception and Onboard Intelligence for Space Missions: A Survey</strong><br>
                         <strong>K. Safavigerdini</strong>, et al.<br>
-                        <em>IEEE Applied Imagery Pattern Recognition Workshop (<strong>AIPR</strong>)</em>, 2023.
+                        <em>CVPR Workshop (<strong>AI4Space</strong>)</em>, 2026.
+                      </p>
+                      <p>
+                        <strong>Gram-Schmidt Feature Reduction for Local Feature Descriptor Compression</strong><br>
+                        <strong>K. Safavigerdini</strong>, et al.<br>
+                        <em>CVPR Workshop (<strong>VOCVALC</strong>)</em>, 2026.
+                      </p>
+                      <p>
+                        <strong>ECCV 2026 PhysAI Dynamic 4D Reconstruction Challenge: Methods and Results</strong> (Accepted)<br>
+                        Z. Jiang, &hellip;, <strong>K. Safavigerdini</strong>, &hellip;, J. Yang<br>
+                        <em>ECCV Workshop (<strong>PhysAI</strong>)</em>, 2026.
+                      </p>
+                      <p>
+                        <strong>OrthoMDA: Curvature-Preserving Manifold Visualization for Regression Networks via Gram-Schmidt Orthogonalization</strong><br>
+                        <strong>K. Safavigerdini</strong>, et al.<br>
+                        <em>WACV Workshop (<strong>LENS</strong>)</em>, 2026.
+                      </p>
+                      <p>
+                        <strong>Gram-Schmidt Feature Reduction for Disentangling Style from Degradation in Historical Writer Identification</strong><br>
+                        <strong>K. Safavigerdini</strong>, et al.<br>
+                        <em>WACV Workshop (<strong>VisionDocs</strong>)</em>, 2026.
+                      </p>
+                      <p>
+                        <strong>GFR-CAM: Gram-Schmidt Feature Reduction for Hierarchical Class Activation Maps</strong><br>
+                        <strong>K. Safavigerdini</strong>, et al.<br>
+                        <em>ICCV Workshop (<strong>Quo Vadis</strong>)</em>, 2025.
+                      </p>
+                      <p>
+                        <strong>Automated Feature Tracking for Real-Time Kinematic Analysis and Shape Estimation of Carbon Nanotube Growth (VFTrack)</strong><br>
+                        <strong>K. Safavigerdini</strong>, et al.<br>
+                        <em>ICCV Workshop (<strong>CV4MS</strong>)</em>, 2025.
+                      </p>
+                      <p>
+                        <strong>Visual Feature Tracking Algorithm for Veterinary Lameness Assessment in Horses</strong><br>
+                        <strong>K. Safavigerdini</strong>, et al.<br>
+                        <em>IEEE Applied Imagery Pattern Recognition Workshop (<strong>AIPR</strong>)</em>, 2025.
+                      </p>
+                      <p>
+                        <strong>EpiX 2.0: An Enhanced 3D Measurement Tool with Integrated Triangulation for Cultural Heritage and Aerial Photogrammetry Applications</strong><br>
+                        <strong>K. Safavigerdini</strong>, et al.<br>
+                        <em>SPIE Geospatial Informatics XIV</em>, 2024.
                       </p>
                       <p>
                         <strong>CNT Forest Self-Assembly Insights from In-situ ESEM Synthesis</strong><br>
-                        Surya,.., <strong>K. Safavigerdini</strong>, et al.<br>
-                        <em><strong>Carbon</strong></em>, 2024.
+                        R. Surya, &hellip;, <strong>K. Safavigerdini</strong><br>
+                        <em><em><strong>Carbon</strong></em></em>, 2024.
                       </p>
                       <p>
-                        <strong>Stabilizing unstable periodic orbit of unknown fractional-order systems via adaptive delayed feedback control</strong><br>
-                        Yaghooti, <strong>K. Safavigerdini</strong>, et al.<br>
-                        <em>Proceedings of the Institution of Mechanical Engineers (<strong>Proc. ImechE</strong>)</em>, 2023.
+                        <strong>Predicting Mechanical Properties of Carbon Nanotube (CNT) Images Using Multi-Layer Synthetic Finite Element Model Simulations</strong><br>
+                        <strong>K. Safavigerdini</strong>, &hellip;<br>
+                        <em>IEEE International Conference on Image Processing (<strong>ICIP</strong>)</em>, 2023.
                       </p>
                       <p>
-                        <strong>Adaptive synchronization of uncertain fractional-order chaotic systems using sliding mode control techniques</strong><br>
-                        Yaghooti, Siahi, <strong>K. Safavigerdini</strong>, et al.<br>
-                        <em>Proceedings of the Institution of Mechanical Engineers (<strong>Proc. ImechE</strong>)</em>, 2020.
+                        <strong>Creating Semi-Quanta Multi-Layer Synthetic CNT Images Using CycleGAN</strong><br>
+                        <strong>K. Safavigerdini</strong>, &hellip;<br>
+                        <em>IEEE Applied Imagery Pattern Recognition Workshop (<strong>AIPR</strong>)</em>, 2023.
                       </p>
-                  </td>
+                      <p>
+                        <strong>Stabilizing Unstable Periodic Orbit of Unknown Fractional-Order Systems via Adaptive Delayed Feedback Control</strong><br>
+                        B. Yaghooti, <strong>K. Safavigerdini</strong>, et al.<br>
+                        <em><em>Proceedings of the Institution of Mechanical Engineers (<strong>Proc. ImechE</strong>)</em></em>, 2024.
+                      </p>
+                      <p>
+                        <strong>Adaptive Synchronization of Uncertain Fractional-Order Chaotic Systems Using Sliding Mode Control Techniques</strong><br>
+                        B. Yaghooti, <strong>K. Safavigerdini</strong>, et al.<br>
+                        <em><em>Proceedings of the Institution of Mechanical Engineers (<strong>Proc. ImechE</strong>)</em></em>, 2020.
+                      </p>
+                      <p>
+                        <strong>The RetailAction Challenge: Multi-View Shopper-Shelf Interaction Localization</strong> (Accepted)<br>
+                        R. Pietrini, &hellip;, <strong>K. Safavigerdini</strong>, &hellip;, K. Palaniappan<br>
+                        <em>WACV Workshop (<strong>PRAW</strong>)</em>, 2027.
+                      </p>
+                      <p>
+                        <strong>Training-Free CT-Conditioned Spatially Varying Regularization for Longitudinal Whole-Body PSMA PET/CT Registration</strong> (Accepted)<br>
+                        <strong>K. Safavigerdini</strong>, K. Palaniappan<br>
+                        <em>PMLR (Learn2Reg 2026, MICCAI)</em>, 2027.
+                      </p>
+</td>
                 </tr>
               </tbody>
           </table>
@@ -193,10 +267,26 @@
               <tr>
                 <td style="padding:20px;width:100%;vertical-align:middle">
                   <heading>Awards</heading>
-                    <p>
-                      <b>Best Thesis Award for Practical Application</b>, Sharif University, 2016
-                    </p>
+                    <ul>
+                      <li>2026: Graduate Research Fellowship, University of Missouri</li>
+                    </ul>
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+            <tbody>
+              <tr>
+                <td style="padding:20px;width:100%;vertical-align:middle">
+                  <heading>Skills</heading>
+                    <ul>
+                      <li>Computer Vision: Object Detection and Tracking, Feature Reduction/Selection, GANs, Pose Estimation</li>
+                      <li>Programming: Pytorch, Python, C++, Qt</li>
+                      <li>Team Leadership, Project Management and Valuable Industry Contributor</li>
+                      <li>Business Strategy and Analysis (MBA degree)</li>
+                    </ul>
                 </td>
+              </tr>
+            </tbody>
+          </table>
+          <hr>
+</td>
               </tr>
             </tbody>
           </table>
